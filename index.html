@@ -5,90 +5,296 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>YL Studio | Architecture & Design</title>
 <meta name="description" content="YL Studio — Architecture, Interior Design and Urban Planning. Thoughtful spaces, modern design and architectural visualization.">
+
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{font-family:Arial,Helvetica,sans-serif;background:#f4f1eb;color:#222}
 a{text-decoration:none;color:inherit}
-img{width:100%;display:block}
-:root{--bg:#f4f1eb;--dark:#1d211f;--accent:#b39a77;--muted:#777}
-.nav{padding:22px 7%;display:flex;justify-content:space-between;align-items:center;background:var(--bg)}
+img,video{width:100%;display:block}
+
+:root{
+--bg:#f4f1eb;
+--dark:#1d211f;
+--accent:#b39a77;
+--muted:#777
+}
+
+.nav{
+padding:22px 7%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:var(--bg)
+}
 .logo{font-size:24px;letter-spacing:3px;font-weight:700}
-.logo small{display:block;font-size:9px;letter-spacing:2px;font-weight:400;margin-top:5px}
-.links{display:flex;gap:28px;font-size:12px;letter-spacing:1px}
+.logo small{
+display:block;
+font-size:9px;
+letter-spacing:2px;
+font-weight:400;
+margin-top:5px
+}
+.links{
+display:flex;
+gap:28px;
+font-size:12px;
+letter-spacing:1px
+}
 .links a:hover{color:var(--accent)}
-.hero{min-height:80vh;background:var(--dark);color:white;display:flex;align-items:center;position:relative;overflow:hidden}
-.heroimg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.52}
-.hero-content{position:relative;padding:90px 9%;max-width:850px}
-.tag{color:var(--accent);font-size:12px;letter-spacing:4px;text-transform:uppercase}
-.hero h1{font-size:clamp(42px,7vw,90px);font-weight:400;line-height:1.05;margin:25px 0}
-.hero p{max-width:500px;color:#ddd;line-height:1.8;font-size:16px}
-.btn{display:inline-block;margin-top:30px;border:1px solid var(--accent);padding:15px 25px;color:white;font-size:12px;letter-spacing:2px;transition:.3s}
+
+.hero{
+min-height:80vh;
+background:var(--dark);
+color:white;
+display:flex;
+align-items:center;
+position:relative;
+overflow:hidden
+}
+.heroimg{
+position:absolute;
+inset:0;
+width:100%;
+height:100%;
+object-fit:cover;
+opacity:.52
+}
+.hero-content{
+position:relative;
+padding:90px 9%;
+max-width:850px
+}
+.tag{
+color:var(--accent);
+font-size:12px;
+letter-spacing:4px;
+text-transform:uppercase
+}
+.hero h1{
+font-size:clamp(42px,7vw,90px);
+font-weight:400;
+line-height:1.05;
+margin:25px 0
+}
+.hero p{
+max-width:500px;
+color:#ddd;
+line-height:1.8;
+font-size:16px
+}
+.btn{
+display:inline-block;
+margin-top:30px;
+border:1px solid var(--accent);
+padding:15px 25px;
+color:white;
+font-size:12px;
+letter-spacing:2px;
+transition:.3s
+}
 .btn:hover{background:var(--accent);color:#111}
+
 section{padding:90px 8%}
 .sectionhead{margin-bottom:40px}
-.sectionhead small{color:var(--accent);letter-spacing:3px;font-size:11px}
-.sectionhead h2{font-weight:400;font-size:38px;margin-top:15px}
-.about{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.sectionhead small{
+color:var(--accent);
+letter-spacing:3px;
+font-size:11px
+}
+.sectionhead h2{
+font-weight:400;
+font-size:38px;
+margin-top:15px
+}
+
+.about{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:60px;
+align-items:center
+}
 .aboutimg{height:430px;object-fit:cover}
-.about p{line-height:1.9;color:#555;margin-top:20px}
+.about p{
+line-height:1.9;
+color:#555;
+margin-top:20px
+}
+
 .services{background:var(--dark);color:white}
-.servicesgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:#444}
-.service{background:var(--dark);padding:35px}
+.servicesgrid{
+display:grid;
+grid-template-columns:repeat(2,1fr);
+gap:1px;
+background:#444
+}
+.service{
+background:var(--dark);
+padding:35px
+}
 .service span{color:var(--accent);font-size:12px}
-.service h3{font-weight:400;font-size:23px;margin:18px 0}
-.service p{font-size:14px;color:#bbb;line-height:1.8}
-.projects{display:grid;grid-template-columns:1fr 1fr;gap:25px}
-.project img{height:350px;object-fit:cover}
-.project h3{font-weight:400;margin-top:18px;font-size:20px}
-.project p{font-size:13px;color:var(--muted);margin-top:8px;line-height:1.6}
-.note{font-size:12px;color:var(--muted);margin-top:24px;line-height:1.7}
+.service h3{
+font-weight:400;
+font-size:23px;
+margin:18px 0
+}
+.service p{
+font-size:14px;
+color:#bbb;
+line-height:1.8
+}
+
+.projects{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:25px
+}
+.project img{
+height:350px;
+object-fit:cover
+}
+.project video{
+width:100%;
+height:350px;
+object-fit:cover;
+display:block;
+background:#1d211f
+}
+.project h3{
+font-weight:400;
+margin-top:18px;
+font-size:20px
+}
+.project p{
+font-size:13px;
+color:var(--muted);
+margin-top:8px;
+line-height:1.6
+}
+.note{
+font-size:12px;
+color:var(--muted);
+margin-top:24px;
+line-height:1.7
+}
+
 .interiors{background:#e8e3d9}
-.interiors img{max-height:450px;object-fit:cover}
-.contact{background:var(--dark);color:white;text-align:center}
-.contact p{color:#ccc;line-height:1.8;margin-top:18px}
+.interiors img{
+max-height:450px;
+object-fit:cover
+}
+
+.contact{
+background:var(--dark);
+color:white;
+text-align:center
+}
+.contact p{
+color:#ccc;
+line-height:1.8;
+margin-top:18px
+}
 .contact .btn{margin-top:25px}
-.footer{padding:25px 8%;background:#121513;color:#aaa;font-size:11px;display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
-.footer strong{color:white;letter-spacing:2px} 
-  /* PROJECT INQUIRY FORM */
+
+.footer{
+padding:25px 8%;
+background:#121513;
+color:#aaa;
+font-size:11px;
+display:flex;
+justify-content:space-between;
+gap:15px;
+flex-wrap:wrap
+}
+.footer strong{color:white;letter-spacing:2px}
+
+/* PROJECT INQUIRY FORM */
 .inquiry{background:#f4f1eb}
 .inquiry-wrap{max-width:850px;margin:auto}
 .inquiry-form{display:grid;gap:20px}
-.inquiry-form label{display:block;font-size:14px;margin-bottom:8px;color:#222}
-.inquiry-form input,.inquiry-form select,.inquiry-form textarea{
-width:100%;padding:14px;border:1px solid #ccc;background:#fff;
-font-size:14px;border-radius:2px;color:#222
+.inquiry-form label{
+display:block;
+font-size:14px;
+margin-bottom:8px;
+color:#222
+}
+.inquiry-form input,
+.inquiry-form select,
+.inquiry-form textarea{
+width:100%;
+padding:14px;
+border:1px solid #ccc;
+background:#fff;
+font-size:14px;
+border-radius:2px;
+color:#222
 }
 .inquiry-form textarea{min-height:120px;resize:vertical}
-.inquiry-form .checkline{display:flex;align-items:center;gap:10px;margin-top:10px;font-size:13px}
+.inquiry-form .checkline{
+display:flex;
+align-items:center;
+gap:10px;
+margin-top:10px;
+font-size:13px
+}
 .inquiry-form .checkline input{width:auto}
 .inquiry-form button{
-background:#1d211f;color:white;border:1px solid #b39a77;
-padding:16px;letter-spacing:2px;font-size:12px;cursor:pointer
+background:#1d211f;
+color:white;
+border:1px solid #b39a77;
+padding:16px;
+letter-spacing:2px;
+font-size:12px;
+cursor:pointer
 }
-.inquiry-form button:hover{background:#b39a77;color:#111}
-.inquiry-help{text-align:center;margin-top:30px;font-size:14px;line-height:1.8;color:#555}
-.inquiry-help a{color:#1d211f;text-decoration:underline}
+.inquiry-form button:hover{
+background:#b39a77;
+color:#111
+}
+.inquiry-help{
+text-align:center;
+margin-top:30px;
+font-size:14px;
+line-height:1.8;
+color:#555
+}
+.inquiry-help a{
+color:#1d211f;
+text-decoration:underline
+}
+
 @media(max-width:750px){
-.nav{padding:18px 5%;flex-wrap:wrap;gap:20px}
-.links{gap:15px;flex-wrap:wrap;font-size:10px}
+.nav{
+padding:18px 5%;
+flex-wrap:wrap;
+gap:20px
+}
+.links{
+gap:15px;
+flex-wrap:wrap;
+font-size:10px
+}
 .hero{min-height:70vh}
 .hero-content{padding:70px 7%}
 section{padding:65px 6%}
 .about{grid-template-columns:1fr;gap:30px}
 .aboutimg{height:300px}
 .projects{grid-template-columns:1fr}
-.project img{height:280px}
+.project img,.project video{height:280px}
 .servicesgrid{grid-template-columns:1fr}
 .sectionhead h2{font-size:30px}
 .footer{padding:22px 6%}
 }
 </style>
 </head>
+
 <body>
 
 <header class="nav">
-<div class="logo">YL STUDIO<small>ARCHITECTURE • INTERIOR DESIGN • URBAN PLANNING</small></div>
+<div class="logo">
+YL STUDIO
+<small>ARCHITECTURE • INTERIOR DESIGN • URBAN PLANNING</small>
+</div>
 <nav class="links">
 <a href="#about">ABOUT</a>
 <a href="#services">SERVICES</a>
@@ -134,16 +340,14 @@ section{padding:65px 6%}
 </div>
 </section>
 
-
 <section class="services" id="packages">
 <div class="sectionhead">
-  <small>DESIGN FEES</small>
+<small>DESIGN FEES</small>
 <h2>Design Packages</h2>
 <p style="color:#bbb;margin-top:12px;line-height:1.8">Choose the design package that suits your project.</p>
 </div>
 
 <div class="servicesgrid">
-
 <div class="service">
 <span>INDIVIDUAL DRAWINGS</span>
 <h3>₹76 / sq.ft.</h3>
@@ -189,9 +393,9 @@ section{padding:65px 6%}
 <p style="margin-top:15px">Site visits included.</p>
 <p>Material-buying assistance with YL Studio team, without additional site-visit charges.</p>
 </div>
-
-  </div>
+</div>
 </section>
+
 <section class="inquiry" id="inquiry">
 <div class="sectionhead">
 <small>PROJECT ENQUIRY</small>
@@ -265,7 +469,6 @@ I don't know my total land area.
 
 <div>
 <label>Services Required *</label>
-
 <label class="checkline"><input type="checkbox" name="services" value="Planning / Floor Plan"> Planning / Floor Plan</label>
 <label class="checkline"><input type="checkbox" name="services" value="Exterior Design"> Exterior Design</label>
 <label class="checkline"><input type="checkbox" name="services" value="Interior Design"> Interior Design</label>
@@ -302,55 +505,75 @@ I don't know my total land area.
 CONTACT DIRECTLY ON WHATSAPP
 </a>
 </div>
-
 </div>
-  </section>
+</section>
+
 <section id="projects">
 <div class="sectionhead">
 <small>PORTFOLIO</small>
 <h2>Selected Work</h2>
 </div>
-  <div class="projects">
 
-    <div class="project">
-      <img src="Exterior%20Design%20%40Raikot.png" alt="Exterior Design Raikot">
-      <h3>Exterior Design — Raikot</h3>
-      <p>Modern residential exterior design and visualization.</p>
-    </div>
+<div class="projects">
 
-    <div class="project">
-      <img src="Exterior%20Design%20%40Village%20%20Sahri%20.png" alt="Exterior Design Village Sahri">
-      <h3>Exterior Design — Village Sahri</h3>
-      <p>Residential architecture and exterior visualization.</p>
-    </div>
+<div class="project">
+<img src="Exterior%20Design%20%40Raikot.png" alt="Exterior Design Raikot">
+<h3>Exterior Design — Raikot</h3>
+<p>Modern residential exterior design and visualization.</p>
+</div>
 
-    <div class="project">
-      <img src="Exterior%20Design%20%40Village%20%20Todarpur%20%20.png" alt="Exterior Design Village Todarpur">
-      <h3>Exterior Design — Village Todarpur</h3>
-      <p>Modern architectural elevation and design.</p>
-    </div>
+<div class="project">
+<img src="Exterior%20Design%20%40Village%20%20Sahri%20.png" alt="Exterior Design Village Sahri">
+<h3>Exterior Design — Village Sahri</h3>
+<p>Residential architecture and exterior visualization.</p>
+</div>
 
-    <div class="project">
-    <img src="Interior%20design%20%40Village%20Ajnoud%20.jpg" alt="Interior Design Village Ajnoud">
-    <h3>Interior Design — Village Ajnoud</h3>
-      <p>Interior detailing, materials and spatial design.</p>
-    </div>
+<div class="project">
+<img src="Exterior%20Design%20%40Village%20%20Todarpur%20%20.png" alt="Exterior Design Village Todarpur">
+<h3>Exterior Design — Village Todarpur</h3>
+<p>Modern architectural elevation and design.</p>
+</div>
 
-    <div class="project">
-      <img src="Landscape_design_Burj_littan01.png" alt="Landscape Design Burj Littan">
-      <h3>Landscape Design</h3>
-      <p>Landscape planning and outdoor space design.</p>
-    </div>
+<div class="project">
+<img src="Interior%20design%20%40Village%20Ajnoud%20.jpg" alt="Interior Design Village Ajnoud">
+<h3>Interior Design — Village Ajnoud</h3>
+<p>Interior detailing, materials and spatial design.</p>
+</div>
 
-    <div class="project">
-      <img src="Landscape_design_Burj_littan02.png" alt="Landscape Design Burj Littan">
-      <h3>Landscape Design</h3>
-      <p>Outdoor landscape design and visual presentation.</p>
-    </div>
+<div class="project">
+<img src="Landscape_design_Burj_littan01.png" alt="Landscape Design Burj Littan">
+<h3>Landscape Design</h3>
+<p>Landscape planning and outdoor space design.</p>
+</div>
 
-  </div>
+<div class="project">
+<img src="Landscape_design_Burj_littan02.png" alt="Landscape Design Burj Littan">
+<h3>Landscape Design</h3>
+<p>Outdoor landscape design and visual presentation.</p>
+</div>
+
+<!-- VILLAGE SAHRI VIDEO -->
+<div class="project">
+<video controls playsinline preload="metadata" poster="Exterior%20Design%20%40Village%20%20Sahri%20.png">
+<source src="Village%20Sarhi%20.mp4" type="video/mp4">
+Your browser does not support HTML video.
+</video>
+<h3>Project Video — Village Sahri</h3>
+<p>Architectural project video and design presentation.</p>
+</div>
+
+<!-- VILLAGE TODARPUR VIDEO -->
+<div class="project">
+<video controls playsinline preload="metadata" poster="Exterior%20Design%20%40Village%20%20Todarpur%20%20.png">
+<source src="Village%20Todarpur%20.mp4" type="video/mp4">
+Your browser does not support HTML video.
+</video>
+<h3>Project Video — Village Todarpur</h3>
+<p>Architectural project video and design presentation.</p>
+</div>
+
+</div>
 </section>
-
 
 <section class="interiors">
 <div class="sectionhead">
@@ -358,14 +581,19 @@ CONTACT DIRECTLY ON WHATSAPP
 <h2>Details matter.</h2>
 </div>
 <img src="Interior%20design%20%40Village%20Ajnoud%20.jpg" alt="Interior Design Village Ajnoud">
-<p style="margin-top:20px;line-height:1.8;color:#555">A focused approach to materials, proportions, lighting and detail — shaping spaces with clarity and balance.</p>
+<p style="margin-top:20px;line-height:1.8;color:#555">
+A focused approach to materials, proportions, lighting and detail — shaping spaces with clarity and balance.
+</p>
 </section>
 
 <section class="contact" id="contact">
 <div class="tag">LET'S CONNECT</div>
 <h2 style="font-size:40px;font-weight:400;margin-top:18px">Have a project in mind?</h2>
 <p>Let's discuss your ideas and turn them into a thoughtfully designed space.</p>
-<a class="btn" href="mailto:ylstudio.design@gmail.com">CONTACT YL STUDIO &nbsp; ↗</a><a class="btn" href="https://wa.me/919988410581?text=Hello%20YL%20Studio%2C%20I%20want%20to%20discuss%20a%20project." target="_blank" rel="noopener">WHATSAPP YL STUDIO ↗</a><a class="btn" href="https://wa.me/919855119454?text=Hello%20YL%20Studio%2C%20I%20want%20to%20discuss%20a%20project." target="_blank" rel="noopener">WHATSAPP YL STUDIO 2 ↗</a><a class="btn" href="https://www.instagram.com/design_with_yl/" target="_blank" rel="noopener">INSTAGRAM YL STUDIO ↗</a>
+<a class="btn" href="mailto:ylstudio.design@gmail.com">CONTACT YL STUDIO &nbsp; ↗</a>
+<a class="btn" href="https://wa.me/919988410581?text=Hello%20YL%20Studio%2C%20I%20want%20to%20discuss%20a%20project." target="_blank" rel="noopener">WHATSAPP YL STUDIO ↗</a>
+<a class="btn" href="https://wa.me/919855119454?text=Hello%20YL%20Studio%2C%20I%20want%20to%20discuss%20a%20project." target="_blank" rel="noopener">WHATSAPP YL STUDIO 2 ↗</a>
+<a class="btn" href="https://www.instagram.com/design_with_yl/" target="_blank" rel="noopener">INSTAGRAM YL STUDIO ↗</a>
 </section>
 
 <footer class="footer">
@@ -422,5 +650,6 @@ form.addEventListener("submit", function(e) {
   });
 });
 </script>
+
 </body>
-  </html>
+</html>
